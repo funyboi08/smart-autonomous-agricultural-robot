@@ -2,6 +2,8 @@
 
 An ESP32-powered autonomous agricultural rover built and exhibited in 6 days at **Sri Sri University's Faculty of Engineering & Technology** exhibition. It navigates rows while dodging obstacles, probes soil moisture, digs, drops seeds, waters the soil, and hosts its own local Wi-Fi control dashboard.
 
+See this robot and my other projects on my website: [funyboi.vercel.app](https://funyboi.vercel.app/)
+
 ![Smart Autonomous Agricultural Robot](SmartAgri%20Robot.jpeg)
 
 ---
